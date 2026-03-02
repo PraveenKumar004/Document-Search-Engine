@@ -1,0 +1,32 @@
+.upload-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.upload-box {
+  max-width: 200px;
+}
+
+.upload-btn {
+  white-space: nowrap;
+}
+
+.upload-msg {
+  color: #9ee37d;
+  font-size: 13px;
+  margin-left: 15px;
+}
+
+.nav-links a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .upload-wrapper,
+  .upload-msg {
+    display: none;
+  }
+}

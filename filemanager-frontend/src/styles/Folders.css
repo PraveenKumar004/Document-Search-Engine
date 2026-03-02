@@ -1,0 +1,37 @@
+.folders-container {
+  padding: 30px;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+.folders-title {
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.folder-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.folder-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.folder-card p {
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.folder-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
